@@ -38,4 +38,4 @@ Car buying guides, tips, and industry insights.
 Responsive Design
 Optimized for desktop, tablet, and mobile devices.
 
-![preview img](/Motorly-12-17-2025.png)
+![preview img](/Motorly.png)
